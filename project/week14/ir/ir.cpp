@@ -97,7 +97,6 @@ vector<string> buildVocabulary(const vector<Document>& documents, int selectNum)
             }
         }
     }    
-    //++예외처리
     return vocabulary;
 }
 
